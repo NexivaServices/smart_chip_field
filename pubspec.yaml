@@ -1,0 +1,20 @@
+name: smart_chip_field
+description: A Gmail-style chip input widget for Flutter. Create chips from text input with proper backspace handling, validation, and customization.
+version: 1.0.0
+repository: https://github.com/NexivaServices/smart_chip_field
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  # This package contains no platform-specific code
